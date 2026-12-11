@@ -2,7 +2,7 @@
 ### DATA ANALYTICS • WEB DEVELOPMENT • AI/ML
 
 <p align="center">
-  <img src="assets/vinit-quantix-banner.png" alt="VINIT QUANTIX — Turning Data Into Intelligence" width="100%" />
+  <img src="assets/vinit-quantix-banner.png" alt="VINIT QUANTIX Banner" width="100%" />
 </p>
 
 <p align="center">
