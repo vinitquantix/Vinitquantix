@@ -77,9 +77,25 @@ I'm Vinit Kumar, a B.Tech Computer Science student specializing in Artificial In
 </p>
 
 ## 🤝 Connect With Me
+<h2 align="center">🤝 Connect With Me</h2>
 
-- 💼 [LinkedIn — Vinit Rajput](https://www.linkedin.com/in/vinit-rajput-644166314/)
-- 🐙 [GitHub — @vinitquantix](https://github.com/vinitquantix)
+<p align="center">
+  <a href="https://www.linkedin.com/in/vinit-rajput-644166314" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://www.instagram.com/b_4__badsaah/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.facebook.com/share/1FPLa83cgn/" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
+  </a>
+  <a href="https://x.com/VinitRaajput" target="_blank">
+    <img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" />
+  </a>
+  <a href="https://github.com/vinitquantix" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
