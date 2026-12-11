@@ -1,98 +1,84 @@
+# ⚡ VINIT QUANTIX
+### DATA ANALYTICS • WEB DEVELOPMENT • AI/ML
 
-# 👋 Hi, I'm Vinit Kumar
+<p align="center">
+  <img src="assets/vinit-quantix-banner.png" alt="VINIT QUANTIX — Turning Data Into Intelligence" width="100%" />
+</p>
 
-### 📊 Aspiring Data Analyst | B.Tech CSE (AI & ML)
-
-Welcome to my GitHub profile! I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning, passionate about Data Analytics, Data Visualization, and Machine Learning.
-
-I enjoy exploring datasets, discovering patterns, and transforming raw data into meaningful insights.
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Science (AI & ML)
-- 📊 Interested in Data Analytics and Business Intelligence
-- 🌱 Currently learning Python, SQL, Excel and Power BI
-- 🤖 Exploring Machine Learning and Data Science
-- 💡 Passionate about solving real-world problems using data
-- 🤝 Open to collaboration and learning opportunities
+<p align="center">
+  <strong>Turning Data Into Intelligence.</strong><br/>
+  Aspiring Data Analyst | Web Developer | B.Tech CSE (AI & ML)
+</p>
 
 ---
 
-## 🛠️ Skills & Technologies
+## 👋 About Me
 
-### Programming
-- Python
-- SQL
+I'm Vinit Kumar, a B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning. My primary interest is **Data Analytics**, followed by **Web Development**. I enjoy turning raw data into useful insights and building practical web applications.
 
-### Data Analytics
-- Microsoft Excel
-- Data Cleaning
-- Data Analysis
-- Data Visualization
+- 📊 Primary focus: Data Analytics & Business Intelligence
+- 🌐 Secondary focus: Web Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 🤝 Open to collaboration, internships and learning opportunities
 
-### Visualization Tools
-- Power BI
+## 📊 01. Data Analytics — Primary Focus
+
+- Python and SQL
+- Microsoft Excel and Power BI
+- Data Cleaning, Analysis and Visualization
+- Business Intelligence and dashboard development
 - Chart.js
 
-### Other Technologies
-- Machine Learning
-- HTML
-- CSS
-- JavaScript
-- React.js
-- Node.js
+## 🌐 02. Web Development — Secondary Focus
 
----
+- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS
+- **Backend:** Node.js, Express.js
+- **Other:** REST APIs, JSON-based data handling
 
-## 🚀 My Projects
+## 🤖 03. AI & Machine Learning
 
-### 1. 🏥 Viksit Healthcare Technologies
-A Hospital Management System designed to digitize hospital operations.
+- Machine Learning fundamentals
+- Logistic Regression
+- Recommendation Systems (learning/project exploration)
 
-**Features:**
-- Patient Appointment Booking
-- Token Generation and Live Queue
-- Bed Management
-- Blood Bank Management
-- Pharmacy Management
-- Ambulance Booking
-- Hospital Analytics Dashboard
+## 🚀 Featured Projects
 
-**Technologies:** React.js, Tailwind CSS, Node.js, Express.js, JSON
+| Project | Overview | Technologies |
+|---|---|---|
+| 🏥 **Viksit Healthcare Technologies** | Hospital operations platform covering appointments, token/live queue, bed management, blood bank, pharmacy, ambulance requests and admin analytics. | React · Tailwind CSS · Node.js · Express · JSON |
+| 🩺 **Ayu-Net – Healthcare Risk Assessment Dashboard** | Healthcare-focused dashboard for data visualization and risk-assessment exploration. | HTML · CSS · JavaScript · Chart.js · Logistic Regression |
+| 🎬 **Movie Recommendation System** | Planned ML project focused on movie data analysis and recommendation techniques. | Machine Learning |
 
-### 2. 🩺 Ayu-Net – Healthcare Risk Assessment Dashboard
-A healthcare-focused dashboard designed to visualize health-related data and explore risk assessment using Machine Learning.
+> Add project repository and demo links after publishing each project. Movie Recommendation System is planned; it is not presented as a completed project.
 
-**Technologies:** HTML, CSS, JavaScript, Chart.js, Logistic Regression
+## 🧰 Tools & Technologies
 
-### 3. 🎬 Movie Recommendation System
-A Machine Learning project designed to recommend movies to users based on their preferences and interests.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+</p>
 
-**Focus Areas:**
-- Movie Data Analysis
-- Recommendation Techniques
-- User Preferences
-- Machine Learning
+## 📈 GitHub Overview
 
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vinitrajput13&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vinitrajput13&layout=compact&theme=tokyonight)
-
----
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vinitquantix&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinitquantix&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [Vinit Rajput](https://www.linkedin.com/in/vinit-rajput-644166314/)
-- 🐙 GitHub: [Vinitrajput13](https://github.com/Vinitrajput13)
+- 💼 [LinkedIn — Vinit Rajput](https://www.linkedin.com/in/vinit-rajput-644166314/)
+- 🐙 [GitHub — @vinitquantix](https://github.com/vinitquantix)
 
 ---
 
-### ⭐ Thanks for visiting my profile!
-
-*Always learning, always growing, and turning data into insights.*
+<p align="center"><em>Analyze data. Build solutions. Keep learning.</em></p>
