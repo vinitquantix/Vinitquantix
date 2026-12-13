@@ -100,3 +100,12 @@ I'm Vinit Kumar, a B.Tech Computer Science student specializing in Artificial In
 ---
 
 <p align="center"><em>Analyze data. Build solutions. Keep learning.</em></p>
+---
+
+## 🌐 My Portfolio
+
+**VINIT QUANTIX – Personal Portfolio**
+
+Explore my projects, skills, and journey in Data Analytics.
+
+🚀 [Visit My Portfolio](https://vinit-livid.vercel.app/)
